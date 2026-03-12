@@ -4,7 +4,11 @@
 
 ## Context
 
-Clinicians need to create and manage patient notes for visits. A note is a short clinical entry linked to a patient. Your task is to implement the API route handlers and build a minimal but functional UI.
+Clinicians need to create and manage patient notes for visits. 
+
+A note is a short clinical entry linked to a patient.
+
+Your task is to implement the API route handlers and build a minimal but functional UI.
 
 ## Quick Start
 
