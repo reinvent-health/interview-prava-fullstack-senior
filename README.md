@@ -4,31 +4,46 @@
 
 ## Context
 
-Clinicians need to create and manage patient notes for visits. A note is a short clinical entry linked to a patient. Your task is to implement the API route handlers and build a minimal but functional UI.
+Clinicians need a simple way to create and manage patient notes for clinical visits. Each note is associated with a patient and contains a short clinical summary.
+
+Your task is to implement the required backend API endpoints and build a minimal, functional frontend that allows clinicians to view and manage patients and their notes.
+
+## Expectations
+
+This exercise is intentionally time-boxed, so focus on delivering a clean, maintainable solution rather than a fully featured application.
+
+Write code as if it were part of a production codebase:
+- Prioritize readability and maintainability.
+- Organize the code in a way that supports future development and collaboration.
+- Follow consistent patterns and make reasonable architectural decisions.
+- Feel free to document assumptions or trade-offs if you choose not to implement something.
 
 ## Quick Start
 
 ```bash
 pnpm install
-pnpm dev        # starts server (port 3001) + client (port 5173)
-pnpm test       # runs API acceptance tests
+pnpm dev        # Starts the server (port 3001) and client (port 5173)
+pnpm test       # Runs the API acceptance tests
 ```
 
 ## What's Already Provided
 
-- Project structure with pnpm workspaces (server + client)
+- Project structure using pnpm workspaces (server + client)
 - In-memory data store (`server/src/store.ts`)
 - Seed function (`server/src/seed.ts`)
 - Express app factory (`server/src/app.ts`)
 - Validation middleware (`server/src/middleware/validate.ts`)
-- React app shell with React Router
+- React application shell with React Router
 
 ## What You Need to Implement
 
 ### Server
 
-Expose entities that will allow the display in the frontend
+Implement the API endpoints required by the frontend to display and manage patients and their notes.
 
-### Client (UI pages and components)
+### Client
 
-Build a minimal but working UI allowing a clinician to manage its patients with their notes
+Build a minimal but functional interface that allows a clinician to:
+- View patients
+- View a patient's notes
+- Create, edit, and delete notes
